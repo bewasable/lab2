@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Console2", "Console2.csproj", "{5A6157E4-E1A7-4CDE-95CC-D388834635B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOLID_Fundamentals", "\\iscsi\profstud\maltsevyi\Downloads\SOLID_Fundamentals\SOLID_Fundamentals.csproj", "{79380F27-7417-82FD-4BF9-E5B7D0FE205C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A6157E4-E1A7-4CDE-95CC-D388834635B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A6157E4-E1A7-4CDE-95CC-D388834635B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A6157E4-E1A7-4CDE-95CC-D388834635B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A6157E4-E1A7-4CDE-95CC-D388834635B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79380F27-7417-82FD-4BF9-E5B7D0FE205C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79380F27-7417-82FD-4BF9-E5B7D0FE205C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79380F27-7417-82FD-4BF9-E5B7D0FE205C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79380F27-7417-82FD-4BF9-E5B7D0FE205C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05ADE493-DC73-41E8-A776-A4AB853D154B}
+	EndGlobalSection
+EndGlobal
